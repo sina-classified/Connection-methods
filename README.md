@@ -10,7 +10,7 @@ A curated list of tools, protocols, research projects, and techniques used to ac
 # DNS Methods & DNS tunnels
 
 - [MasterDnsVPN](https://github.com/masterking32/MasterDnsVPN)
-- [WhiteDNS](https://github.com/iampedii/WhiteDNS)
+- [WhiteDNS](https://github.com/WhiteDNS)
 - [TheFeed](https://github.com/sartoopjj/thefeed)
 - [noizdns-deploy](https://github.com/anonvector/noizdns-deploy)
 - [SlipNet](https://github.com/anonvector/SlipNet/tree/main)
