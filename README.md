@@ -73,6 +73,7 @@ A curated list of tools, protocols, research projects, and techniques used to ac
 - [MahsaNG](https://github.com/GFW-knocker/MahsaNG)
 - [Psiphon Tunnel Core](https://github.com/Psiphon-Labs/psiphon-tunnel-core)
 - [Psiphon Android](https://github.com/Psiphon-Inc/psiphon-android)
+- [Carbon](https://github.com/sinamp00/Carbon) — free, open-source Android VPN client with multiple connection options. [Client details](clients/carbon.md)
 - [shirokhorshid](https://github.com/shirokhorshid/shirokhorshid-android)
 - [uTLS](https://github.com/refraction-networking/utls)
 - [zapret](https://github.com/bol-van/zapret)
